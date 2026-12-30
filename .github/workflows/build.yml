@@ -3,7 +3,7 @@ name: Build Geode Mod
 on:
   push:
     branches:
-        - '**'
+      - '**'
 jobs:
   build:
     strategy:
@@ -36,4 +36,5 @@ jobs:
     steps:
       - uses: geode-sdk/build-geode-mod-docker/merge@v1
         with:
+          zstd: false
           upload: true
